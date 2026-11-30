@@ -54,15 +54,15 @@ nav.topnav .pills a[aria-current="page"]{background:#FFC000;color:#1F3864;border
 
 <div class="card"><h2>Primary sources used</h2>
 <table><tr><th>Dataset</th><th>As-of</th><th>File / URL</th><th>Used for</th></tr>
-<tr><td>APMI PMS Industry AUM</td><td>Month-end through Sep-2026</td>
-<td><a href="https://apmiindia.org/storagebox/images/Important/PMS%20Industry%20Aum_1.pdf" target="_blank" rel="noopener">PMS Industry Aum_1.pdf</a></td>
-<td>Overview, segments, MoM/YoY</td></tr>
+<tr><td>APMI / SEBI industry AUM &amp; clients</td><td>Month-end through Oct-2026</td>
+<td><a href="https://apmiindia.org/storagebox/images/Important/PMS%20Industry%20Aum_1.pdf" target="_blank" rel="noopener">PMS Industry Aum_1.pdf</a> (to Sep-2026) + <a href="https://www.sebi.gov.in/statistics/assets-managed.html" target="_blank" rel="noopener">SEBI Oct-2026 report</a></td>
+<td>Overview, segments, MoM/YoY. Oct-2026 row is from SEBI (APMI PDF not yet updated).</td></tr>
 <tr><td>APMI PMS-level AUM &amp; clients</td><td>30-Jun-25, 30-Sep-25, 31-Dec-25, 31-Mar-26</td>
 <td><a href="https://apmiindia.org/storagebox/images/Important/FY%2025-26:%20AUM%20&%20Client%20Count%20Data-PMS%20Level_1.pdf" target="_blank" rel="noopener">FY25-26 PMS Level PDF</a></td>
 <td>League table, Kotak firm totals</td></tr>
-<tr><td>SEBI Report of Portfolio Managers</td><td>30-Sep-2026 (also Aug-2026)</td>
-<td><a href="https://www.sebi.gov.in/statistics/assets-managed/archive-month/sep-2026.html" target="_blank" rel="noopener">sebi.gov.in …/sep-2026.html</a></td>
-<td>Asset-class mix, EPFO split</td></tr>
+<tr><td>SEBI Report of Portfolio Managers</td><td>31-Oct-2026 (also 30-Sep-2026)</td>
+<td><a href="https://www.sebi.gov.in/statistics/assets-managed.html" target="_blank" rel="noopener">sebi.gov.in/statistics/assets-managed.html</a></td>
+<td>Asset-class mix, EPFO split, Oct-2026 industry AUM/clients row</td></tr>
 <tr><td>APMI PMS-level AUM &amp; clients FY26-27</td><td>30-Jun-26, 30-Sep-26</td>
 <td><a href="https://apmiindia.org/storagebox/images/Important/FY%2026-27:%20AUM%20&%20Client%20Count%20Data-PMS%20Level_1.pdf" target="_blank" rel="noopener">FY26-27 PMS Level PDF</a></td>
 <td>League table, Kotak firm totals, peer set (aggregate)</td></tr>
@@ -72,9 +72,9 @@ nav.topnav .pills a[aria-current="page"]{background:#FFC000;color:#1F3864;border
 <tr><td>APMI Insights</td><td>Oct-2026</td>
 <td><a href="https://insights.apmiindia.org/dashboard" target="_blank" rel="noopener">insights.apmiindia.org</a> (public, no login)</td>
 <td>PMS provider strategy AUM &amp; IA counts, benchmark returns, inception dates, IA-level AUM trend</td></tr>
-<tr><td>APMI Industry Compendium</td><td>September 2026</td>
-<td><a href="https://apmiindia.org/apmi/industryCompendium.htm?action=downloadseptember2026compendium" target="_blank" rel="noopener">Compendium Sep'26</a></td>
-<td>Net flows (Jul–Sep 2026, FY27 YTD)</td></tr>
+<tr><td>APMI Industry Compendium</td><td>October 2026</td>
+<td><a href="https://apmiindia.org/apmi/industryCompendium.htm?action=downloadoctober2026compendium" target="_blank" rel="noopener">Compendium Oct'26</a></td>
+<td>Net flows (Jul–Oct 2026, FY27 YTD)</td></tr>
 <tr><td>KMAMC Annual Report FY2024-25</td><td>31-Mar-2025</td>
 <td>Kotak investor-relations PDF (DPMS/NDPMS breakout)</td>
 <td>Kotak discretionary vs ND AUM</td></tr>
@@ -83,7 +83,7 @@ nav.topnav .pills a[aria-current="page"]{background:#FFC000;color:#1F3864;border
 <ul>
 <li>No invented numbers. Derived fields are only MoM/YoY differences and percentage shares, clearly labeled.</li>
 <li>AUM MoM change ≠ net flows (includes mark-to-market).</li>
-<li>APMI industry series footnotes: (1) Discretionary includes EPFO/PF; (2) Advisory is value of assets under advisory.</li>
+<li>APMI industry series footnotes: (1) Discretionary includes EPFO/PF; (2) Advisory is value of assets under advisory. The Oct-2026 month is taken from the SEBI PM report because APMI's Industry AUM PDF had not yet been extended; the two series match historically.</li>
 <li>Desktop layout (viewport width 1280) to match the AMFI dashboard set.</li>
 <li>Strategy performance: the full APMI IA performance table is pulled per strategy type, service type and benchmark (research/scrape_ia_perf.py); APMI Insights data via research/fetch_insights.py. Peer categories follow APMI's grouping (strategy type + service type + benchmark).</li>
 <li>Level playing field: each Kotak IA is compared only with peers in that same APMI group who report a 3-year TWRR and have AUM ≥ ₹250 cr. A Kotak IA that fails a filter is still shown, with a note. Customised variants are not merged. APMI has only four broad categories; the official benchmark is used as a style proxy. Excess return is omitted because the IA performance table does not include benchmark index returns. Risk measures (volatility, drawdown, Sharpe) are omitted because APMI does not publish them. A figure of 0.00 is treated as not reported.</li>
@@ -95,5 +95,5 @@ nav.topnav .pills a[aria-current="page"]{background:#FFC000;color:#1F3864;border
 
 </div>
 <div class="pager"><a href="level_playing_field.html"><small>Previous</small>Level field</a><a class="allb" href="index.html">PMS hub</a><span></span></div>
-<footer>Built 21-Nov-2026 17:35 IST for Hasnain · Kotak AMC distribution view · Sources: APMI &amp; SEBI (see Sources page). Past performance is not indicative of future results.</footer>
+<footer>Built 30-Nov-2026 16:09 IST for Hasnain · Kotak AMC distribution view · Sources: APMI &amp; SEBI (see Sources page). Past performance is not indicative of future results.</footer>
 </body></html>
