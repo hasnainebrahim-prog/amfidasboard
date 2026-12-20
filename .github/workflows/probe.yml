@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/setup-python@v5
         with: {python-version: '3.12'}
-      - run: pip install -q pandas xlrd openpyxl lxml beautifulsoup4 requests
+      - run: pip install -q pandas xlrd openpyxl lxml beautifulsoup4 requests pdfplumber
       - name: probe
         run: |
           python - <<'PY'
@@ -19,15 +19,15 @@ jobs:
           H={'User-Agent':'Mozilla/5.0 (dashboard refresh)'}
           def get(u):
               r=requests.get(u,headers=H,timeout=60); print('GET',u,r.status_code,len(r.content),r.headers.get('content-type'),flush=True); return r
-          r=get('https://www.amfiindia.com/spages/amnov2026repo.xls')
-          try:
-              xl=pd.ExcelFile(io.BytesIO(r.content))
-              for s in xl.sheet_names:
-                  df=xl.parse(s,header=None); print('SHEET',s,df.shape); print(df.head(110).to_string())
-          except Exception as e:
-              print('XLS ERR',e); print(r.content[:400])
-          r=get('https://portal.amfiindia.com/rssNAV.aspx?fwise=y'); print(r.text[:2500])
-          r=get('https://www.sebi.gov.in/statistics/assets-managed.html'); t=r.text; i=t.find('<table'); print(t[i:i+5000])
-          r=get('https://www.amfiindia.com/otherdata/amfi-monthlynote'); print(len(r.text))
-          print(sorted(set(re.findall(r'[^"\'\s]*Monthly_Note[^"\'\s]*\.pdf',r.text)))[:20])
+          r=get('https://www.sebi.gov.in/statistics/assets-managed.html'); t=r.text; i=t.find('As on'); print('SEBI HEAD:',t[max(0,i-300):i+120])
+          r=get('https://www.amfiindia.com/otherdata/amfi-monthlynote')
+          links=sorted(set(re.findall(r'https://www\.amfiindia\.com/uploads/AMFI_Monthly_Note[^"\'\s]*\.pdf',r.text))); print(links)
+          i=r.text.find('Nov2026'); print('CONTEXT:',r.text[max(0,i-600):i+200])
+          import pdfplumber
+          r=get('https://www.amfiindia.com/uploads/AMFI_Monthly_Note_Nov2026_de9a67eb76.pdf')
+          with pdfplumber.open(io.BytesIO(r.content)) as pdf:
+              print('PAGES',len(pdf.pages))
+              for n,pg in enumerate(pdf.pages[:12]):
+                  tx=pg.extract_text() or ''
+                  if re.search(r'SIP',tx): print('=== PAGE',n+1); print(tx[:2500])
           PY
