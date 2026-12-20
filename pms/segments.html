@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=1280">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>MF &amp; PMS Industry Dashboard — Service-type segments</title>
 <style>
 *{box-sizing:border-box}
@@ -13,8 +13,8 @@ header.page a{color:#FFD5D6}header.page a:hover{color:#fff}
 .k{background:#fff;border-radius:10px;padding:12px 14px;box-shadow:0 1px 3px #0002;border-left:5px solid #ED1C24}
 .k .t{font-size:12px;color:#666}
 .k .v{font-size:22px;font-weight:700;color:#1F3864;margin:4px 0}
-.k .s{font-size:11.5px;color:#444}
-.k .src{font-size:10px;color:#888;margin-top:4px}
+.k .s{font-size:12.5px;color:#444}
+.k .src{font-size:12px;color:#595959;margin-top:4px}
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}
 .grid3{display:grid;grid-template-columns:1fr 1fr 1fr;gap:16px}
 .card{background:#fff;border-radius:10px;padding:14px;box-shadow:0 1px 3px #0002;margin-bottom:14px}
@@ -36,21 +36,21 @@ a{color:#0B5CAD;font-weight:700}
 html{scroll-padding-top:140px}
 nav.topnav{position:sticky;top:0;z-index:1000;background:#1F3864;display:flex;align-items:flex-start;gap:12px;padding:12px 24px;font-size:16px;font-weight:700;line-height:1.2;box-shadow:0 3px 8px rgba(0,0,0,.4);border-bottom:4px solid #ED1C24}
 nav.topnav a{margin:0;text-decoration:none;display:inline-flex;align-items:center;min-height:46px;border-radius:24px;white-space:nowrap;box-sizing:border-box;font-weight:700}
-nav.topnav a.home{flex:0 0 auto;padding:0 24px;background:#ED1C24;color:#fff;font-size:18px;border:2px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,.35)}
-nav.topnav a.home:hover{background:#c8141b}
+nav.topnav a.home{flex:0 0 auto;padding:0 24px;background:#C8141B;color:#fff;font-size:18px;border:2px solid #fff;box-shadow:0 2px 5px rgba(0,0,0,.35)}
+nav.topnav a.home:hover{background:#A50F15}
 nav.topnav .pills{display:flex;flex-wrap:wrap;gap:8px;flex:1 1 auto;min-width:0}
 nav.topnav .pills a{padding:0 18px;background:#fff;color:#1F3864;font-size:15px;border:2px solid #fff}
-nav.topnav .pills a:hover{background:#FFE3E4;border-color:#ED1C24}
+nav.topnav .pills a:hover{background:#FFE3E4;border-color:#C8141B}
 nav.topnav .pills a[aria-current="page"]{background:#FFC000;color:#1F3864;border-color:#FFC000;box-shadow:inset 0 0 0 2px #1F3864}
 .pager{display:flex;gap:14px;padding:18px 24px 36px;max-width:1400px;box-sizing:border-box}
 .pager a{flex:1 1 0;display:flex;flex-direction:column;justify-content:center;min-height:64px;padding:10px 22px;border-radius:14px;background:#1F3864;color:#fff;text-decoration:none;font-size:17px;font-weight:700;box-shadow:0 2px 5px rgba(0,0,0,.3)}
 .pager a small{font-weight:600;font-size:13px;opacity:.95;margin-bottom:3px}
-.pager a.next{background:#ED1C24;text-align:right}
+.pager a.next{background:#C8141B;text-align:right}
 .pager a.allb{flex:0 0 auto;background:#fff;color:#1F3864;border:3px solid #1F3864;text-align:center;align-items:center}
-</style></head><body>
+</style><link rel="stylesheet" href="../a11y.css"><script src="../a11y.js" defer></script></head><body><a class="skip-link" href="#main">Skip to main content</a>
 <nav class="topnav" aria-label="Dashboard sections"><a class="home" href="index.html">MF &amp; PMS Industry Dashboard</a><div class="pills"><a href="overview.html">Overview</a><a href="segments.html" aria-current="page">Segments</a><a href="asset_allocation.html">Asset mix</a><a href="league.html">League table</a><a href="kotak.html">Kotak PMS</a><a href="peers.html">Peer set</a><a href="level_playing_field.html">Level field</a><a href="sources.html">Sources</a></div></nav>
 <header class="page"><h1>Service-type segments</h1><div class="sub">Discretionary, non-discretionary, co-investment, advisory</div></header>
-<div class="wrap">
+<div class="wrap" id="main">
 
 <div class="kpis">
   <div class="k"><div class="t">Discretionary</div><div class="v">₹37.73 L cr</div>
@@ -67,9 +67,9 @@ nav.topnav .pills a[aria-current="page"]{background:#FFC000;color:#1F3864;border
   <div class="src">SEBI / APMI series · Oct-26 · SEBI note 1</div></div>
 </div>
 <div class="grid">
-  <div class="card"><h2>AUM by service type</h2><img src="charts/aum_by_segment.png" alt="AUM by segment">
+  <div class="card"><h2>AUM by service type</h2><img src="charts/aum_by_segment.png" alt="Line chart of PMS AUM by service type over time. The Oct-2026 split is in the table below.">
   <p class="note">Source: APMI PMS Industry AUM PDF. Discretionary includes EPFO/PF funds (SEBI footnote).</p></div>
-  <div class="card"><h2>Clients by service type</h2><img src="charts/clients_by_segment.png" alt="Clients by segment">
+  <div class="card"><h2>Clients by service type</h2><img src="charts/clients_by_segment.png" alt="Line chart of PMS client numbers by service type over time; co-investment is left out because its numbers are small. The Oct-2026 split is in the table below.">
   <p class="note">Co-investment client counts are small and omitted from the line chart for scale; see table.</p></div>
 </div>
 <div class="card"><h2>Oct-2026 mix</h2>
