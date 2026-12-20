@@ -1,0 +1,98 @@
+# Keeps latest.html and main_dashboard.html up to date with AMFI and SEBI figures.
+# Runs every morning. On most days nothing new is out and the run changes nothing.
+# If a source can't be read or a number looks wrong, that part of the pages is left as it was
+# and the run is marked as failed, so GitHub sends an email about it.
+name: Refresh dashboard data
+
+on:
+  schedule:
+    - cron: '30 5 * * *'   # 05:30 UTC = 11:00 IST, every day
+  workflow_dispatch:       # "Run workflow" button; the SIP boxes are optional
+    inputs:
+      sip_month:
+        description: 'Optional. Month of SIP figures to add by hand, like 2026-12'
+        required: false
+      sip_contribution_cr:
+        description: 'SIP contribution for that month, in Rs crore (from the AMFI Monthly Note)'
+        required: false
+      sip_aum_lakh_cr:
+        description: 'SIP AUM, in Rs lakh crore (optional)'
+        required: false
+      sip_accounts_crore:
+        description: 'Contributing SIP accounts, in crore (optional)'
+        required: false
+  pull_request:
+    paths:
+      - 'scripts/refresh/**'
+      - '.github/workflows/refresh-data.yml'
+      - 'data/refresh_state.json'
+
+permissions:
+  contents: write
+  pages: write
+
+concurrency:
+  group: refresh-data
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install the readers for Excel and web pages
+        run: pip install -r scripts/refresh/requirements.txt
+
+      - name: Test run against the live sources (pull requests only, writes nothing)
+        if: github.event_name == 'pull_request'
+        run: python scripts/refresh/refresh.py --dry-run
+
+      - name: Fetch new figures and rebuild the pages
+        id: refresh
+        if: github.event_name != 'pull_request'
+        continue-on-error: true
+        env:
+          SIP_MONTH: ${{ inputs.sip_month }}
+          SIP_CONTRIBUTION: ${{ inputs.sip_contribution_cr }}
+          SIP_AUM: ${{ inputs.sip_aum_lakh_cr }}
+          SIP_ACCOUNTS: ${{ inputs.sip_accounts_crore }}
+        run: |
+          if [ -n "$SIP_MONTH" ]; then
+            python scripts/refresh/refresh.py --sip "$SIP_MONTH" "$SIP_CONTRIBUTION" "$SIP_AUM" "$SIP_ACCOUNTS"
+          else
+            python scripts/refresh/refresh.py
+          fi
+
+      - name: Save the updated pages
+        id: save
+        if: github.event_name != 'pull_request'
+        run: |
+          if git diff --quiet -- latest.html main_dashboard.html data/refresh_state.json; then
+            echo "No new figures today."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add latest.html main_dashboard.html data/refresh_state.json
+          git commit -m "Refresh dashboard figures from AMFI and SEBI"
+          git push
+          echo "pushed=yes" >> "$GITHUB_OUTPUT"
+
+      - name: Ask GitHub Pages to republish
+        if: steps.save.outputs.pushed == 'yes'
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages will publish on its own."
+
+      - name: Flag a problem
+        if: steps.refresh.outcome == 'failure'
+        run: |
+          echo "::error::A source could not be read or a number failed a check. That part of the pages was left unchanged. The run summary says which."
+          exit 1

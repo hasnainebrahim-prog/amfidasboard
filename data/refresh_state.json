@@ -1,0 +1,1277 @@
+{
+ "_about": "Figures the refresh job keeps between runs. mf, quarters, amcs and pms are filled from AMFI and SEBI automatically. sip is filled by hand (or from the \"Run workflow\" form) because AMFI publishes SIP only in a PDF note.",
+ "last_checked": "10-Dec-2026",
+ "mf": {
+  "2025-11": {
+   "aum_cr": 8080000.0,
+   "avg_aum_cr": null,
+   "folios": 258600000.0,
+   "nf": 32755.36,
+   "eq_aum_cr": 3565999.9999999995,
+   "eqnf": 29911.05,
+   "debtnf": -25692.63,
+   "hynf": 13299.2,
+   "pasnf": 15189.34,
+   "cats": {
+    "Large Cap": 1639.8,
+    "Mid Cap": 4486.91,
+    "Small Cap": 4406.9,
+    "Flexi Cap": 8135.01,
+    "Multi Cap": 2462.84,
+    "Large & Mid Cap": 4503.31,
+    "Sectoral/Thematic": 1864.99,
+    "Value/Contra": 1219.44,
+    "Focused": 2039.73,
+    "ELSS": -570.17,
+    "Liquid": -14050.72,
+    "Overnight": -37624.53,
+    "Money Market": 11104.37,
+    "Arbitrage": 4191.91,
+    "Multi Asset": 5314.86,
+    "Index Funds": 1726.81,
+    "Gold ETF": 3741.79,
+    "Other ETFs (excl. gold)": 9720.74
+   },
+   "seeded": true
+  },
+  "2025-12": {
+   "aum_cr": 8023000.0,
+   "avg_aum_cr": null,
+   "folios": 261300000.0,
+   "nf": -66590.7,
+   "eq_aum_cr": 3572999.9999999995,
+   "eqnf": 28054.06,
+   "debtnf": -132410.37,
+   "hynf": 10755.57,
+   "pasnf": 26576.67,
+   "cats": {
+    "Large Cap": 1567.42,
+    "Mid Cap": 4175.81,
+    "Small Cap": 3823.82,
+    "Flexi Cap": 10019.27,
+    "Multi Cap": 2254.95,
+    "Large & Mid Cap": 4093.51,
+    "Sectoral/Thematic": 945.99,
+    "Value/Contra": 1088.51,
+    "Focused": 1056.82,
+    "ELSS": -717.73,
+    "Liquid": -47307.95,
+    "Overnight": 254.25,
+    "Money Market": -40464.36,
+    "Arbitrage": 126.31,
+    "Multi Asset": 7425.98,
+    "Index Funds": 1730.5,
+    "Gold ETF": 11646.74,
+    "Other ETFs (excl. gold)": 13199.44
+   },
+   "seeded": true
+  },
+  "2026-01": {
+   "aum_cr": 8101000.000000001,
+   "avg_aum_cr": null,
+   "folios": 266300000.0,
+   "nf": 156458.63,
+   "eq_aum_cr": 3486999.9999999995,
+   "eqnf": 24028.59,
+   "debtnf": 74827.13,
+   "hynf": 17356.02,
+   "pasnf": 39073.12,
+   "cats": {
+    "Large Cap": 2004.98,
+    "Mid Cap": 3185.47,
+    "Small Cap": 2942.11,
+    "Flexi Cap": 7672.36,
+    "Multi Cap": 1995.23,
+    "Large & Mid Cap": 3181.89,
+    "Sectoral/Thematic": 1042.56,
+    "Value/Contra": 992.89,
+    "Focused": 1556.96,
+    "ELSS": -593.69,
+    "Liquid": 30681.55,
+    "Overnight": 46280.05,
+    "Money Market": 12763.47,
+    "Arbitrage": 3293.3,
+    "Multi Asset": 10485.38,
+    "Index Funds": 27.3,
+    "Gold ETF": 24039.96,
+    "Other ETFs (excl. gold)": 15005.87
+   },
+   "seeded": true
+  },
+  "2026-02": {
+   "aum_cr": 8203000.0,
+   "avg_aum_cr": null,
+   "folios": 270600000.0,
+   "nf": 94530.0,
+   "eq_aum_cr": 3539000.0,
+   "eqnf": 25977.91,
+   "debtnf": 42106.31,
+   "hynf": 11983.37,
+   "pasnf": 12975.54,
+   "cats": {
+    "Large Cap": 2111.68,
+    "Mid Cap": 4002.99,
+    "Small Cap": 3881.06,
+    "Flexi Cap": 6924.65,
+    "Multi Cap": 1933.53,
+    "Large & Mid Cap": 3137.73,
+    "Sectoral/Thematic": 2987.29,
+    "Value/Contra": 727.07,
+    "Focused": 900.72,
+    "ELSS": -650.02,
+    "Liquid": 59077.39,
+    "Overnight": -14006.21,
+    "Money Market": 6266.51,
+    "Arbitrage": 591.85,
+    "Multi Asset": 8476.26,
+    "Index Funds": 3233.44,
+    "Gold ETF": 5254.95,
+    "Other ETFs (excl. gold)": 4487.15
+   },
+   "seeded": true
+  },
+  "2026-03": {
+   "aum_cr": 7373000.0,
+   "avg_aum_cr": null,
+   "folios": 273900000.0,
+   "nf": -239910.0,
+   "eq_aum_cr": 3198000.0,
+   "eqnf": 40450.26,
+   "debtnf": -294987.18,
+   "hynf": -16538.47,
+   "pasnf": 30236.85,
+   "cats": {
+    "Large Cap": 2997.84,
+    "Mid Cap": 6063.53,
+    "Small Cap": 6263.56,
+    "Flexi Cap": 10054.12,
+    "Multi Cap": 2981.55,
+    "Large & Mid Cap": 5307.25,
+    "Sectoral/Thematic": 2698.82,
+    "Value/Contra": 2155.55,
+    "Focused": 2424.59,
+    "ELSS": -437.34,
+    "Liquid": -134987.64,
+    "Overnight": -40227.9,
+    "Money Market": -29206.98,
+    "Arbitrage": -21113.7,
+    "Multi Asset": 5212.73,
+    "Index Funds": 8168.76,
+    "Gold ETF": 2265.68,
+    "Other ETFs (excl. gold)": 19802.41
+   },
+   "seeded": true
+  },
+  "2026-04": {
+   "aum_cr": 8192000.0,
+   "avg_aum_cr": null,
+   "folios": 275300000.0,
+   "nf": 322402.98,
+   "eq_aum_cr": 3574000.0,
+   "eqnf": 38440.2,
+   "debtnf": 247490.03,
+   "hynf": 20565.24,
+   "pasnf": 18421.02,
+   "cats": {
+    "Large Cap": 2524.61,
+    "Mid Cap": 6551.4,
+    "Small Cap": 6885.9,
+    "Flexi Cap": 10147.85,
+    "Multi Cap": 3806.01,
+    "Large & Mid Cap": 4490.49,
+    "Sectoral/Thematic": 1949.36,
+    "Value/Contra": 1478.08,
+    "Focused": 1194.8,
+    "ELSS": -567.73,
+    "Liquid": 165104.67,
+    "Overnight": 31420.45,
+    "Money Market": 20642.59,
+    "Arbitrage": 12378.46,
+    "Multi Asset": 5113.3,
+    "Index Funds": 4625.85,
+    "Gold ETF": 3040.31,
+    "Other ETFs (excl. gold)": 10754.86
+   },
+   "seeded": true
+  },
+  "2026-05": {
+   "aum_cr": 8158000.0,
+   "avg_aum_cr": null,
+   "folios": 276600000.0,
+   "nf": -64021.17,
+   "eq_aum_cr": 3614000.0,
+   "eqnf": 22907.77,
+   "debtnf": -96948.51,
+   "hynf": 10560.24,
+   "pasnf": -402.0,
+   "cats": {
+    "Large Cap": 1592.93,
+    "Mid Cap": 4385.06,
+    "Small Cap": 4945.57,
+    "Flexi Cap": 5175.54,
+    "Multi Cap": 2291.01,
+    "Large & Mid Cap": 3278.22,
+    "Sectoral/Thematic": 647.87,
+    "Value/Contra": 509.57,
+    "Focused": 830.25,
+    "ELSS": -650.78,
+    "Liquid": -29680.94,
+    "Overnight": -15524.77,
+    "Money Market": -24691.74,
+    "Arbitrage": 5697.9,
+    "Multi Asset": 3928.51,
+    "Index Funds": 943.26,
+    "Gold ETF": -725.04,
+    "Other ETFs (excl. gold)": -620.22
+   },
+   "seeded": true
+  },
+  "2026-06": {
+   "aum_cr": 8222000.0,
+   "avg_aum_cr": null,
+   "folios": 278600000.0,
+   "nf": -52948.78,
+   "eq_aum_cr": 3734000.0000000005,
+   "eqnf": 28973.41,
+   "debtnf": -109053.65,
+   "hynf": 12892.76,
+   "pasnf": 16622.45,
+   "cats": {
+    "Large Cap": 2067.48,
+    "Mid Cap": 6090.17,
+    "Small Cap": 5601.96,
+    "Flexi Cap": 5231.31,
+    "Multi Cap": 3070.26,
+    "Large & Mid Cap": 4321.32,
+    "Sectoral/Thematic": 1469.26,
+    "Value/Contra": 686.79,
+    "Focused": 1118.18,
+    "ELSS": -633.88,
+    "Liquid": -42293.29,
+    "Overnight": -10579.58,
+    "Money Market": -10595.39,
+    "Arbitrage": 5799.0,
+    "Multi Asset": 4810.76,
+    "Index Funds": -58.54,
+    "Gold ETF": 3443.23,
+    "Other ETFs (excl. gold)": 13237.76
+   },
+   "seeded": true
+  },
+  "2026-07": {
+   "aum_cr": 8576000.0,
+   "avg_aum_cr": null,
+   "folios": 280900000.0,
+   "nf": 235902.39,
+   "eq_aum_cr": 3836000.0,
+   "eqnf": 24697.39,
+   "debtnf": 187511.32,
+   "hynf": 11490.56,
+   "pasnf": 12607.39,
+   "cats": {
+    "Large Cap": -1321.69,
+    "Mid Cap": 6192.31,
+    "Small Cap": 7767.5,
+    "Flexi Cap": 4709.08,
+    "Multi Cap": 3227.29,
+    "Large & Mid Cap": 3425.34,
+    "Sectoral/Thematic": 1328.27,
+    "Value/Contra": -144.61,
+    "Focused": 642.18,
+    "ELSS": -959.13,
+    "Liquid": 119065.85,
+    "Overnight": 40412.55,
+    "Money Market": 21180.23,
+    "Arbitrage": 6502.44,
+    "Multi Asset": 3753.38,
+    "Index Funds": 1536.6,
+    "Gold ETF": 1558.75,
+    "Other ETFs (excl. gold)": 9512.05
+   },
+   "seeded": true
+  },
+  "2026-08": {
+   "aum_cr": 8708000.0,
+   "avg_aum_cr": null,
+   "folios": 283500000.0,
+   "nf": 41353.6,
+   "eq_aum_cr": 3921000.0,
+   "eqnf": 29328.62,
+   "debtnf": -8127.32,
+   "hynf": 10045.34,
+   "pasnf": 10948.36,
+   "cats": {
+    "Large Cap": -1147.36,
+    "Mid Cap": 6989.4,
+    "Small Cap": 7973.33,
+    "Flexi Cap": 5059.42,
+    "Multi Cap": 3732.77,
+    "Large & Mid Cap": 3872.79,
+    "Sectoral/Thematic": 1713.0,
+    "Value/Contra": 1352.41,
+    "Focused": 994.74,
+    "ELSS": -1078.32,
+    "Liquid": 19934.29,
+    "Overnight": -30654.25,
+    "Money Market": 11734.71,
+    "Arbitrage": 3789.02,
+    "Multi Asset": 3670.97,
+    "Index Funds": 787.49,
+    "Gold ETF": 2596.7,
+    "Other ETFs (excl. gold)": 7564.17
+   },
+   "seeded": true
+  },
+  "2026-09": {
+   "aum_cr": 8264000.0,
+   "avg_aum_cr": null,
+   "folios": 286200000.0,
+   "nf": -133375.57,
+   "eq_aum_cr": 3754000.0,
+   "eqnf": 38306.55,
+   "debtnf": -183155.76,
+   "hynf": -456.68,
+   "pasnf": 11887.37,
+   "cats": {
+    "Large Cap": 859.47,
+    "Mid Cap": 7834.84,
+    "Small Cap": 9038.57,
+    "Flexi Cap": 6701.8,
+    "Multi Cap": 3859.55,
+    "Large & Mid Cap": 4271.22,
+    "Sectoral/Thematic": 3640.08,
+    "Value/Contra": 1193.01,
+    "Focused": 1390.84,
+    "ELSS": -662.14,
+    "Liquid": -95743.2,
+    "Overnight": -7281.2,
+    "Money Market": -50846.21,
+    "Arbitrage": -3956.38,
+    "Multi Asset": 3666.98,
+    "Index Funds": -3614.03,
+    "Gold ETF": 4450.61,
+    "Other ETFs (excl. gold)": 11050.79
+   },
+   "seeded": true
+  },
+  "2026-10": {
+   "aum_cr": 8339000.0,
+   "avg_aum_cr": 8518000.0,
+   "folios": 287811432.0,
+   "nf": 173839.91,
+   "eq_aum_cr": 3715000.0,
+   "eqnf": 32993.64,
+   "debtnf": 113437.89,
+   "hynf": 3514.06,
+   "pasnf": 23394.49,
+   "cats": {
+    "Large Cap": 1032.39,
+    "Mid Cap": 4892.62,
+    "Small Cap": 6407.5,
+    "Flexi Cap": 4979.95,
+    "Multi Cap": 2977.86,
+    "Large & Mid Cap": 8484.23,
+    "Sectoral/Thematic": 1714.07,
+    "Value/Contra": 2250.35,
+    "Focused": 925.35,
+    "ELSS": -577.88,
+    "Liquid": 70533.75,
+    "Overnight": 54893.05,
+    "Money Market": 1501.94,
+    "Arbitrage": 3928.89,
+    "Multi Asset": 1514.66,
+    "Index Funds": 3090.51,
+    "Gold ETF": 3474.03,
+    "Other ETFs (excl. gold)": 16829.95
+   },
+   "seeded": true,
+   "source": "https://www.amfiindia.com/spages/amoct2026repo.xls"
+  },
+  "2026-11": {
+   "aum_cr": 8888835.316524,
+   "avg_aum_cr": 8882514.224835,
+   "folios": 289598432.0,
+   "nf": -4178.715949,
+   "eq_aum_cr": 4095413.796658,
+   "eqnf": 6929.259587,
+   "debtnf": -28667.24481,
+   "hynf": 2783.425772,
+   "pasnf": 14685.146039,
+   "cats": {
+    "Large Cap": -3520.84,
+    "Mid Cap": 3800.97,
+    "Small Cap": 5258.29,
+    "Flexi Cap": 3122.01,
+    "Multi Cap": 1718.64,
+    "Large & Mid Cap": 1263.97,
+    "Sectoral/Thematic": -2659.5,
+    "Value/Contra": -960.45,
+    "Focused": 363.09,
+    "ELSS": -1283.38,
+    "Liquid": 23944.85,
+    "Overnight": -30598.76,
+    "Money Market": -17233.76,
+    "Arbitrage": 5845.29,
+    "Multi Asset": 179.09,
+    "Index Funds": -1801.11,
+    "Gold ETF": 9076.77,
+    "Other ETFs (excl. gold)": 7409.48
+   },
+   "schemes": [
+    {
+     "group": "I",
+     "name": "Overnight Fund",
+     "net": -30598.760126
+    },
+    {
+     "group": "I",
+     "name": "Liquid Fund",
+     "net": 23944.851965
+    },
+    {
+     "group": "I",
+     "name": "Ultra Short Term Fund",
+     "net": -1613.693903
+    },
+    {
+     "group": "I",
+     "name": "Ultra Short to Short Term Fund",
+     "net": -1806.664299
+    },
+    {
+     "group": "I",
+     "name": "Money Market Fund",
+     "net": -17233.758129
+    },
+    {
+     "group": "I",
+     "name": "Short Term Fund",
+     "net": -899.374328
+    },
+    {
+     "group": "I",
+     "name": "Medium Term Fund",
+     "net": -368.017123
+    },
+    {
+     "group": "I",
+     "name": "Medium to Long Term Fund",
+     "net": -36.96269
+    },
+    {
+     "group": "I",
+     "name": "Long Term Fund",
+     "net": -438.836805
+    },
+    {
+     "group": "I",
+     "name": "Dynamic Term Fund",
+     "net": 17.830168
+    },
+    {
+     "group": "I",
+     "name": "Corporate Bond Fund",
+     "net": -1900.894344
+    },
+    {
+     "group": "I",
+     "name": "Credit Risk Fund",
+     "net": -64.134939
+    },
+    {
+     "group": "I",
+     "name": "Banking and PSU Debt Fund",
+     "net": -960.669439
+    },
+    {
+     "group": "I",
+     "name": "Gilt Fund",
+     "net": -223.23331
+    },
+    {
+     "group": "I",
+     "name": "10-year Constant Maturity Gilt Fund",
+     "net": 158.53175
+    },
+    {
+     "group": "I",
+     "name": "Floating Interest Rates Fund",
+     "net": 1050.933443
+    },
+    {
+     "group": "I",
+     "name": "Sectoral Fund",
+     "net": 2305.607299
+    },
+    {
+     "group": "II",
+     "name": "Multi Cap Fund",
+     "net": 1718.636114
+    },
+    {
+     "group": "II",
+     "name": "Large Cap Fund",
+     "net": -3520.840941
+    },
+    {
+     "group": "II",
+     "name": "Large & Mid Cap Fund",
+     "net": 1263.972951
+    },
+    {
+     "group": "II",
+     "name": "Mid Cap Fund",
+     "net": 3800.973251
+    },
+    {
+     "group": "II",
+     "name": "Small Cap Fund",
+     "net": 5258.287305
+    },
+    {
+     "group": "II",
+     "name": "Flexi Cap Fund",
+     "net": 3122.014763
+    },
+    {
+     "group": "II",
+     "name": "Dividend Yield Fund",
+     "net": -173.54766
+    },
+    {
+     "group": "II",
+     "name": "Value Fund",
+     "net": -502.489336
+    },
+    {
+     "group": "II",
+     "name": "Contra Fund",
+     "net": -457.959445
+    },
+    {
+     "group": "II",
+     "name": "Focused Fund",
+     "net": 363.089349
+    },
+    {
+     "group": "II",
+     "name": "Sectoral Fund",
+     "net": -414.597203
+    },
+    {
+     "group": "II",
+     "name": "Thematic Fund",
+     "net": -2244.904547
+    },
+    {
+     "group": "II",
+     "name": "ELSS- Tax Saver Fund",
+     "net": -1283.375013
+    },
+    {
+     "group": "III",
+     "name": "Conservative Hybrid Fund",
+     "net": -236.576375
+    },
+    {
+     "group": "III",
+     "name": "Balanced Hybrid Fund",
+     "net": -2.10663
+    },
+    {
+     "group": "III",
+     "name": "Aggressive Hybrid Fund",
+     "net": -348.065623
+    },
+    {
+     "group": "III",
+     "name": "Balanced Advantage Fund/ Dynamic Asset Allocation",
+     "net": -1837.444773
+    },
+    {
+     "group": "III",
+     "name": "Multi Asset Allocation Fund",
+     "net": 179.092163
+    },
+    {
+     "group": "III",
+     "name": "Arbitrage Fund",
+     "net": 5845.285836
+    },
+    {
+     "group": "III",
+     "name": "Equity Savings Fund",
+     "net": -816.758825
+    },
+    {
+     "group": "IV",
+     "name": "Life Cycle Fund with Maturity of 5 Years",
+     "net": 0.690548
+    },
+    {
+     "group": "IV",
+     "name": "Life Cycle Fund with Maturity of 10 Years",
+     "net": 2.362434
+    },
+    {
+     "group": "IV",
+     "name": "Life Cycle Fund with Maturity of 15 Years",
+     "net": 2.52355
+    },
+    {
+     "group": "IV",
+     "name": "Life Cycle Fund with Maturity of 20 Years",
+     "net": 0.0
+    },
+    {
+     "group": "IV",
+     "name": "Life Cycle Fund with Maturity of 25 Years",
+     "net": 0.0
+    },
+    {
+     "group": "IV",
+     "name": "Life Cycle Fund with Maturity of 30 Years",
+     "net": 4.561797
+    },
+    {
+     "group": "V",
+     "name": "Retirement Fund",
+     "net": -65.645959
+    },
+    {
+     "group": "V",
+     "name": "Childrens' Fund",
+     "net": 240.560699
+    },
+    {
+     "group": "VI",
+     "name": "Equity Funds",
+     "net": -91.853666
+    },
+    {
+     "group": "VI",
+     "name": "Debt Funds",
+     "net": -1735.69036
+    },
+    {
+     "group": "VI",
+     "name": "Hybrid Fund",
+     "net": 26.437414
+    },
+    {
+     "group": "VII",
+     "name": "Equity ETF",
+     "net": -824.529538
+    },
+    {
+     "group": "VII",
+     "name": "Debt ETF",
+     "net": -1043.283509
+    },
+    {
+     "group": "VII",
+     "name": "Hybrid ETF",
+     "net": -0.98623
+    },
+    {
+     "group": "VII",
+     "name": "Gold ETF",
+     "net": 9076.770245
+    },
+    {
+     "group": "VII",
+     "name": "Silver ETF",
+     "net": 9278.281683
+    },
+    {
+     "group": "VII",
+     "name": "Other ETF",
+     "net": 0.0
+    },
+    {
+     "group": "VII",
+     "name": "ETFs investing overseas",
+     "net": 0.0
+    },
+    {
+     "group": "VIII",
+     "name": "Fund of Funds investing overseas",
+     "net": -764.543595
+    }
+   ],
+   "source": "https://www.amfiindia.com/spages/amnov2026repo.xls"
+  }
+ },
+ "quarters": [
+  {
+   "q": "Jul-Sep 2025",
+   "industry_cr": 7714203.86,
+   "kotak_cr": 555952.14,
+   "share": 7.21,
+   "rank": 5,
+   "n": 49
+  },
+  {
+   "q": "Oct-Dec 2025",
+   "industry_cr": 8100941.12,
+   "kotak_cr": 573307.21,
+   "share": 7.08,
+   "rank": 5,
+   "n": 52
+  },
+  {
+   "q": "Jan-Mar 2026",
+   "industry_cr": 8153966.49,
+   "kotak_cr": 580950.24,
+   "share": 7.12,
+   "rank": 5,
+   "n": 52
+  },
+  {
+   "q": "Apr-Jun 2026",
+   "industry_cr": 8314467.41,
+   "kotak_cr": 590460.0,
+   "share": 7.1,
+   "rank": 5,
+   "n": 55
+  },
+  {
+   "q": "Jul-Sep 2026",
+   "industry_cr": 8721847.57,
+   "kotak_cr": 614115.71,
+   "share": 7.04,
+   "rank": 5,
+   "n": 57
+  }
+ ],
+ "amcs": {
+  "Apr-Jun 2026": [
+   {
+    "amc": "SBI Mutual Fund",
+    "excl_cr": 1257352.29,
+    "fof_cr": null,
+    "rank": 1
+   },
+   {
+    "amc": "ICICI Prudential Mutual Fund",
+    "excl_cr": 1114544.13,
+    "fof_cr": null,
+    "rank": 2
+   },
+   {
+    "amc": "HDFC Mutual Fund",
+    "excl_cr": 935100.38,
+    "fof_cr": null,
+    "rank": 3
+   },
+   {
+    "amc": "Nippon India Mutual Fund",
+    "excl_cr": 751518.71,
+    "fof_cr": null,
+    "rank": 4
+   },
+   {
+    "amc": "Kotak Mahindra Mutual Fund",
+    "excl_cr": 590460.0,
+    "fof_cr": null,
+    "rank": 5
+   },
+   {
+    "amc": "Aditya Birla Sun Life Mutual Fund",
+    "excl_cr": 427675.22,
+    "fof_cr": null,
+    "rank": 6
+   },
+   {
+    "amc": "UTI Mutual Fund",
+    "excl_cr": 392691.07,
+    "fof_cr": null,
+    "rank": 7
+   },
+   {
+    "amc": "Axis Mutual Fund",
+    "excl_cr": 369030.12,
+    "fof_cr": null,
+    "rank": 8
+   },
+   {
+    "amc": "DSP Mutual Fund",
+    "excl_cr": 229801.6,
+    "fof_cr": null,
+    "rank": 9
+   },
+   {
+    "amc": "Mirae Asset Mutual Fund",
+    "excl_cr": 224952.42,
+    "fof_cr": null,
+    "rank": 11
+   },
+   {
+    "amc": "Tata Mutual Fund",
+    "excl_cr": 228538.18,
+    "fof_cr": null,
+    "rank": 10
+   },
+   {
+    "amc": "Bandhan Mutual Fund",
+    "excl_cr": 204046.05,
+    "fof_cr": null,
+    "rank": 12
+   },
+   {
+    "amc": "Edelweiss Mutual Fund",
+    "excl_cr": 170951.15,
+    "fof_cr": null,
+    "rank": 13
+   },
+   {
+    "amc": "PPFAS Mutual Fund",
+    "excl_cr": 160807.1,
+    "fof_cr": null,
+    "rank": 14
+   },
+   {
+    "amc": "Invesco Mutual Fund",
+    "excl_cr": 146008.7,
+    "fof_cr": null,
+    "rank": 15
+   }
+  ],
+  "Jul-Sep 2026": [
+   {
+    "amc": "SBI Mutual Fund",
+    "excl_cr": 1309607.41,
+    "fof_cr": 24919.61
+   },
+   {
+    "amc": "ICICI Prudential Mutual Fund",
+    "excl_cr": 1155870.56,
+    "fof_cr": 64610.06
+   },
+   {
+    "amc": "HDFC Mutual Fund",
+    "excl_cr": 969075.95,
+    "fof_cr": 27878.36
+   },
+   {
+    "amc": "Nippon India Mutual Fund",
+    "excl_cr": 787052.99,
+    "fof_cr": 16467.12
+   },
+   {
+    "amc": "Kotak Mahindra Mutual Fund",
+    "excl_cr": 614115.71,
+    "fof_cr": 19884.22
+   },
+   {
+    "amc": "Aditya Birla Sun Life Mutual Fund",
+    "excl_cr": 441786.97,
+    "fof_cr": 4876.88
+   },
+   {
+    "amc": "UTI Mutual Fund",
+    "excl_cr": 402336.96,
+    "fof_cr": 2247.38
+   },
+   {
+    "amc": "Axis Mutual Fund",
+    "excl_cr": 382966.01,
+    "fof_cr": 8587.67
+   },
+   {
+    "amc": "DSP Mutual Fund",
+    "excl_cr": 244022.15,
+    "fof_cr": 3673.94
+   },
+   {
+    "amc": "Mirae Asset Mutual Fund",
+    "excl_cr": 237420.85,
+    "fof_cr": 7942.81
+   },
+   {
+    "amc": "Tata Mutual Fund",
+    "excl_cr": 236198.88,
+    "fof_cr": 3002.22
+   },
+   {
+    "amc": "Bandhan Mutual Fund",
+    "excl_cr": 217748.66,
+    "fof_cr": 2147.25
+   },
+   {
+    "amc": "Edelweiss Mutual Fund",
+    "excl_cr": 177098.7,
+    "fof_cr": 23882.09
+   },
+   {
+    "amc": "PPFAS Mutual Fund",
+    "excl_cr": 169069.05,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Invesco Mutual Fund",
+    "excl_cr": 164686.57,
+    "fof_cr": 688.29
+   },
+   {
+    "amc": "Motilal Oswal Mutual Fund",
+    "excl_cr": 158857.58,
+    "fof_cr": 11415.26
+   },
+   {
+    "amc": "HSBC Mutual Fund",
+    "excl_cr": 156995.18,
+    "fof_cr": 1069.33
+   },
+   {
+    "amc": "Franklin Templeton Mutual Fund",
+    "excl_cr": 132775.55,
+    "fof_cr": 1379.75
+   },
+   {
+    "amc": "Canara Robeco Mutual Fund",
+    "excl_cr": 124404.14,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "quant Mutual Fund",
+    "excl_cr": 104273.95,
+    "fof_cr": 18.91
+   },
+   {
+    "amc": "Sundaram Mutual Fund",
+    "excl_cr": 82522.08,
+    "fof_cr": 66.66
+   },
+   {
+    "amc": "Baroda BNP Paribas Mutual Fund",
+    "excl_cr": 54645.53,
+    "fof_cr": 382.67
+   },
+   {
+    "amc": "LIC Mutual Fund",
+    "excl_cr": 50035.02,
+    "fof_cr": 824.57
+   },
+   {
+    "amc": "WhiteOak Capital Mutual Fund",
+    "excl_cr": 44844.69,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Mahindra Manulife Mutual Fund",
+    "excl_cr": 38140.07,
+    "fof_cr": 14.37
+   },
+   {
+    "amc": "Bajaj Finserv Mutual Fund",
+    "excl_cr": 37841.86,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Union Mutual Fund",
+    "excl_cr": 28551.57,
+    "fof_cr": 425.56
+   },
+   {
+    "amc": "PGIM India Mutual Fund",
+    "excl_cr": 27858.82,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Jio BlackRock Mutual Fund",
+    "excl_cr": 22467.4,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Bank of India Mutual Fund",
+    "excl_cr": 17977.66,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Zerodha CASE Mutual Fund",
+    "excl_cr": 16820.86,
+    "fof_cr": 783.34
+   },
+   {
+    "amc": "Helios Mutual Fund",
+    "excl_cr": 14466.12,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "JM Financial Mutual Fund",
+    "excl_cr": 13499.73,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "360 ONE Mutual Fund",
+    "excl_cr": 12825.29,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "ITI Mutual Fund",
+    "excl_cr": 12468.67,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Abakkus Mutual Fund",
+    "excl_cr": 10100.8,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Navi Mutual Fund",
+    "excl_cr": 9944.15,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Trust Mutual Fund",
+    "excl_cr": 7445.08,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "NJ Mutual Fund",
+    "excl_cr": 7375.46,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Groww Mutual Fund",
+    "excl_cr": 6571.31,
+    "fof_cr": 758.47
+   },
+   {
+    "amc": "Old Bridge Mutual Fund",
+    "excl_cr": 4736.23,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Quantum Mutual Fund",
+    "excl_cr": 3321.72,
+    "fof_cr": 802.31
+   },
+   {
+    "amc": "Samco Mutual Fund",
+    "excl_cr": 2546.04,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "The Wealth Company Mutual Fund",
+    "excl_cr": 1848.63,
+    "fof_cr": 15.76
+   },
+   {
+    "amc": "Unifi Mutual Fund",
+    "excl_cr": 1676.39,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Shriram Mutual Fund",
+    "excl_cr": 1170.91,
+    "fof_cr": 0.78
+   },
+   {
+    "amc": "Taurus Mutual Fund",
+    "excl_cr": 1096.82,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "IL&FS Mutual Fund (IDF)",
+    "excl_cr": 950.01,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Capitalmind Mutual Fund",
+    "excl_cr": 630.26,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Angel One Mutual Fund",
+    "excl_cr": 621.2,
+    "fof_cr": 45.88
+   },
+   {
+    "amc": "Choice Mutual Fund",
+    "excl_cr": 261.19,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "ASK Mutual Fund",
+    "excl_cr": 103.5,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "AlphaGrep Mutual Fund",
+    "excl_cr": 89.84,
+    "fof_cr": 7.69
+   },
+   {
+    "amc": "Monarch Mutual Fund",
+    "excl_cr": 26.44,
+    "fof_cr": 0.0
+   },
+   {
+    "amc": "Lakshya Mutual Fund",
+    "excl_cr": 2.41,
+    "fof_cr": 0.0
+   }
+  ]
+ },
+ "pms": {
+  "2026-06": {
+   "clients": {
+    "disc": 210598,
+    "nondisc": 7822,
+    "coinv": 746,
+    "adv": 1278
+   },
+   "aum": {
+    "disc": 3671898,
+    "nondisc": 342479,
+    "coinv": 6118,
+    "adv": 305532
+   },
+   "grand_cr": 4326027,
+   "epfo_cr": 3125327,
+   "pms_count": 498
+  },
+  "2026-07": {
+   "clients": {
+    "disc": 213204,
+    "nondisc": 7999,
+    "coinv": 788,
+    "adv": 1288
+   },
+   "aum": {
+    "disc": 3736925,
+    "nondisc": 352523,
+    "coinv": 6712,
+    "adv": 314662
+   },
+   "grand_cr": 4410822,
+   "epfo_cr": 3186580,
+   "pms_count": 514
+  },
+  "2026-08": {
+   "clients": {
+    "disc": 215697,
+    "nondisc": 7993,
+    "coinv": 837,
+    "adv": 1306
+   },
+   "aum": {
+    "disc": 3755457,
+    "nondisc": 354814,
+    "coinv": 6845,
+    "adv": 317477
+   },
+   "grand_cr": 4434593,
+   "epfo_cr": 3191753,
+   "pms_count": 511
+  },
+  "2026-09": {
+   "clients": {
+    "disc": 218514,
+    "nondisc": 8249,
+    "coinv": 774,
+    "adv": 1381
+   },
+   "aum": {
+    "disc": 3763090,
+    "nondisc": 353509,
+    "coinv": 6875,
+    "adv": 322823
+   },
+   "grand_cr": 4446297,
+   "epfo_cr": 3211906,
+   "pms_count": 526
+  },
+  "2026-10": {
+   "clients": {
+    "disc": 220314,
+    "nondisc": 8290,
+    "coinv": 762,
+    "adv": 1392
+   },
+   "aum": {
+    "disc": 3773417,
+    "nondisc": 357520,
+    "coinv": 7319,
+    "adv": 312585
+   },
+   "grand_cr": 4450841,
+   "epfo_cr": 3230607,
+   "pms_count": 531
+  }
+ },
+ "sip": {
+  "2025-11": {
+   "contribution_cr": 29445.0,
+   "sip_aum_lcr": 16.53,
+   "accounts_crore": 9.43
+  },
+  "2025-12": {
+   "contribution_cr": 31002.0,
+   "sip_aum_lcr": 16.63,
+   "accounts_crore": 9.79
+  },
+  "2026-01": {
+   "contribution_cr": 31002.0,
+   "sip_aum_lcr": 16.36,
+   "accounts_crore": 9.92
+  },
+  "2026-02": {
+   "contribution_cr": 29845.0,
+   "sip_aum_lcr": 16.64,
+   "accounts_crore": 9.44
+  },
+  "2026-03": {
+   "contribution_cr": 32087.0,
+   "sip_aum_lcr": 15.11,
+   "accounts_crore": 9.72
+  },
+  "2026-04": {
+   "contribution_cr": 31115.0,
+   "sip_aum_lcr": 16.85,
+   "accounts_crore": 9.65
+  },
+  "2026-05": {
+   "contribution_cr": 30954.0,
+   "sip_aum_lcr": 17.12,
+   "accounts_crore": 9.64
+  },
+  "2026-06": {
+   "contribution_cr": 31781.0,
+   "sip_aum_lcr": 17.7,
+   "accounts_crore": 9.78
+  },
+  "2026-07": {
+   "contribution_cr": 31961.0,
+   "sip_aum_lcr": 18.2,
+   "accounts_crore": 9.9
+  },
+  "2026-08": {
+   "contribution_cr": 32297.0,
+   "sip_aum_lcr": 18.62,
+   "accounts_crore": 10.02
+  },
+  "2026-09": {
+   "contribution_cr": 32490.0,
+   "sip_aum_lcr": 17.86,
+   "accounts_crore": 10.06
+  },
+  "2026-10": {
+   "contribution_cr": 32160.0,
+   "sip_aum_lcr": 17.68,
+   "accounts_crore": 10.0
+  },
+  "2026-11": {
+   "contribution_cr": 31965.0,
+   "sip_aum_lcr": 19.47,
+   "accounts_crore": 9.99
+  }
+ },
+ "manual_labels": {
+  "direct": "Oct-26",
+  "league": "Mar-26",
+  "kotak_pms": "31-Oct-2026"
+ }
+}
