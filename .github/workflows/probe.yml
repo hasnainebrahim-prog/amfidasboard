@@ -1,0 +1,33 @@
+name: probe data sources (temporary)
+on:
+  push:
+    branches: [probe-sources]
+permissions:
+  contents: read
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.12'}
+      - run: pip install -q pandas xlrd openpyxl lxml beautifulsoup4 requests
+      - name: probe
+        run: |
+          python - <<'PY'
+          import requests, pandas as pd, io, re
+          pd.set_option('display.width',250); pd.set_option('display.max_columns',30); pd.set_option('display.max_colwidth',45)
+          H={'User-Agent':'Mozilla/5.0 (dashboard refresh)'}
+          def get(u):
+              r=requests.get(u,headers=H,timeout=60); print('GET',u,r.status_code,len(r.content),r.headers.get('content-type'),flush=True); return r
+          r=get('https://www.amfiindia.com/spages/amnov2026repo.xls')
+          try:
+              xl=pd.ExcelFile(io.BytesIO(r.content))
+              for s in xl.sheet_names:
+                  df=xl.parse(s,header=None); print('SHEET',s,df.shape); print(df.head(110).to_string())
+          except Exception as e:
+              print('XLS ERR',e); print(r.content[:400])
+          r=get('https://portal.amfiindia.com/rssNAV.aspx?fwise=y'); print(r.text[:2500])
+          r=get('https://www.sebi.gov.in/statistics/assets-managed.html'); t=r.text; i=t.find('<table'); print(t[i:i+5000])
+          r=get('https://www.amfiindia.com/otherdata/amfi-monthlynote'); print(len(r.text))
+          print(sorted(set(re.findall(r'[^"\'\s]*Monthly_Note[^"\'\s]*\.pdf',r.text)))[:20])
+          PY
