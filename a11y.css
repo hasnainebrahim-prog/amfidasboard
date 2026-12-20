@@ -1,0 +1,37 @@
+/* Accessibility and readability layer (WCAG 2.2 AA). Shared by every page. */
+.skip-link{position:absolute;left:12px;top:-60px;z-index:2000;background:#fff;color:#1F3864;font:700 16px/1.2 Segoe UI,Roboto,Arial,sans-serif;padding:12px 18px;border:3px solid #1F3864;border-radius:8px;text-decoration:underline}
+.skip-link:focus{top:12px}
+#main:focus{outline:none}
+/* Clear keyboard focus ring on every link, button and control */
+a:focus-visible,button:focus-visible,select:focus-visible,input:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:3px solid #000 !important;outline-offset:3px !important;box-shadow:0 0 0 6px #fff !important}
+nav.topnav a:focus-visible,header a:focus-visible{outline-color:#fff !important;box-shadow:0 0 0 6px #000 !important}
+/* Let pages shrink to the screen instead of forcing a 1200-1280px canvas */
+body{min-width:0 !important}
+img{max-width:100%;height:auto}
+canvas{max-width:100%}
+/* Wide tables scroll inside their own box rather than pushing the page sideways */
+.a11y-scroll{overflow-x:auto;max-width:100%}
+/* "Show the numbers" box under each interactive chart */
+details.a11y-data{margin:8px 0 2px;font-size:13px;color:#222}
+details.a11y-data summary{cursor:pointer;color:#0B5CAD;font-weight:700;text-decoration:underline;padding:6px 0;min-height:24px}
+details.a11y-data p{margin:4px 0 8px;color:#333}
+details.a11y-data table{border-collapse:collapse;font-size:12.5px;width:auto;min-width:50%}
+details.a11y-data th,details.a11y-data td{border:1px solid #ccd3de;padding:4px 8px;text-align:right;white-space:nowrap;color:#222;background:#fff}
+details.a11y-data th{background:#e9eef6;color:#1F3864}
+details.a11y-data th:first-child,details.a11y-data td:first-child{text-align:left}
+.visually-hidden{position:absolute !important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+@media (prefers-reduced-motion:reduce){*{transition:none !important;animation:none !important;scroll-behavior:auto !important}}
+/* Narrow screens and 200% zoom */
+@media (max-width:1000px){
+  .grid,.grid3,.g2,.ql,.statgrid{grid-template-columns:1fr !important}
+  .kpis{grid-template-columns:repeat(2,minmax(0,1fr)) !important}
+  nav.topnav{position:static !important;flex-wrap:wrap}
+  html{scroll-padding-top:0 !important}
+  .pager{flex-wrap:wrap}
+  .pager a{flex:1 1 100%}
+  .wrap{padding-left:12px !important;padding-right:12px !important}
+}
+@media (max-width:560px){
+  .kpis{grid-template-columns:1fr !important}
+  header h1{font-size:20px !important}
+}
